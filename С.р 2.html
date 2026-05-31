@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя Візитівка</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background-color:#f4f4f4;
+        }
+
+        header{
+            background:#2c3e50;
+            color:white;
+            text-align:center;
+            padding:30px;
+        }
+
+        nav{
+            background:#34495e;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        nav a:hover{
+            color:#f1c40f;
+        }
+
+        section{
+            max-width:1000px;
+            margin:30px auto;
+            padding:20px;
+            background:white;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color:#2c3e50;
+            margin-bottom:15px;
+        }
+
+        .skills{
+            display:flex;
+            flex-wrap:wrap;
+            gap:10px;
+        }
+
+        .skill{
+            background:#3498db;
+            color:white;
+            padding:10px 15px;
+            border-radius:20px;
+        }
+
+        button{
+            background:#27ae60;
+            color:white;
+            border:none;
+            padding:12px 20px;
+            border-radius:5px;
+            cursor:pointer;
+            margin-top:15px;
+        }
+
+        button:hover{
+            background:#219150;
+        }
+
+        footer{
+            text-align:center;
+            background:#2c3e50;
+            color:white;
+            padding:20px;
+            margin-top:20px;
+        }
+
+        #message{
+            margin-top:15px;
+            font-weight:bold;
+            color:#27ae60;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Дичев Артем</h1>
+    <p>Студент-програміст</p>
+</header>
+
+<nav>
+    <a href="#about">Про мене</a>
+    <a href="#skills">Навички</a>
+    <a href="#contacts">Контакти</a>
+</nav>
+
+<section id="about">
+    <h2>Про мене</h2>
+    <p>
+        Мене звати Дичев Артем. Я студент спеціальності
+        "Інженерія програмного забезпечення". Цікавлюся веб-розробкою, дизайном
+         та створенням сучасних інформаційних систем. Люблю огірки.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Мої навички</h2>
+
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">C#</div>
+        <div class="skill">SQL</div>
+        <div class="skill">MS Access</div>
+    </div>
+
+    <button onclick="showMessage()">
+        Натисни мене
+    </button>
+
+    <p id="message"></p>
+</section>
+
+<section id="contacts">
+    <h2>Контакти</h2>
+
+    <p><strong>Email:</strong> jrdicvev@gmail.com</p>
+    <p><strong>Телефон:</strong> +380 69 420 42 67</p>
+    <p><strong>Telegram:</strong> @ruktotuk</p>
+</section>
+
+<footer>
+    <p>© 2026 Сайт-візитівка. Всі права захищені.</p>
+</footer>
+
+<script>
+    function showMessage() {
+        document.getElementById("message").innerHTML =
+        "knopka";
+    }
+</script>
+
+</body>
+</html>
